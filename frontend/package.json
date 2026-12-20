@@ -1,0 +1,24 @@
+{
+  "name": "sdcs-frontend",
+  "version": "1.0.0",
+  "description": "The frontend portion of the Science Data Collection Software",
+  "license": "GPL-3.0-or-later",
+  "author": "cocoazawa and Nekopan1529",
+  "type": "esnext",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
